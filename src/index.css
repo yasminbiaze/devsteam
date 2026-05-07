@@ -1,0 +1,51 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#10233b;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+  height:70px;
+
+  background:#0b1526;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:0 40px;
+}
+
+input{
+  width:300px;
+
+  height:35px;
+
+  border:none;
+
+  background:#28496b;
+
+  padding-left:10px;
+
+  color:white;
+}
+
+button{
+  background:#8bc500;
+
+  border:none;
+
+  padding:10px 20px;
+
+  cursor:pointer;
+
+  font-weight:bold;
+}
